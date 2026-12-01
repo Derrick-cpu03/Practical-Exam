@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F9FC">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="235dp"
+        android:orientation="vertical"
+        android:padding="22dp"
+        android:background="@drawable/header_gradient">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/arxiv_explorer"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Search_Papers"
+            android:textSize="19sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="4dp"/>
+
+        <!-- SEARCH BAR -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:orientation="horizontal"
+            android:background="@drawable/search_background"
+            android:layout_marginTop="32dp"
+            android:gravity="center_vertical">
+
+            <EditText
+                android:id="@+id/searchInput"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:autofillHints="" android:hint="@string/Search_Papers_Authors_Topics"
+                android:paddingStart="18dp"
+                android:paddingEnd="5dp"
+                android:textSize="15sp"
+                android:textColor="#263445"
+                android:textColorHint="#8995A5"
+                android:background="@null"
+                android:singleLine="true"
+                android:inputType="text"/>
+
+            <Button
+                android:id="@+id/searchButton"
+                android:layout_width="65dp"
+                android:layout_height="match_parent"
+                android:text="@string/Search"
+                android:textSize="32sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#7655E8"
+                android:stateListAnimator="@null"
+                android:padding="0dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- MAIN CONTENT -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="25dp"
+            android:gravity="center_horizontal">
+
+            <!-- WELCOME CARD -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="25dp"
+                android:background="@drawable/welcome_card"
+                android:layout_marginTop="65dp"
+                tools:ignore="UselessParent">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/Search_arxiv_papers"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#172333"
+                    android:gravity="center"
+                    android:layout_marginBottom="22dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/enter_keywords_author_names_or_topics_to_search_through_millions_of_academic_papers_from_arxiv_org"
+                    android:textSize="17sp"
+                    android:textColor="#526273"
+                    android:gravity="center"
+                    android:lineSpacingExtra="7dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/Search_tips"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="#172333"
+                    android:layout_marginTop="28dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/try_machine_learning_or_neural_networks_n_n_search_by_author_geoffrey_hinton_n_n_use_specific_terms_for_better_results"
+                    android:textSize="16sp"
+                    android:textColor="#526273"
+                    android:lineSpacingExtra="5dp"
+                    android:layout_marginTop="12dp"/>
+
+                <!-- SEARCH RESULTS -->
+                <TextView
+                    android:id="@+id/resultsText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="15sp"
+                    android:textColor="#263445"
+                    android:layout_marginTop="15dp"
+                    android:textIsSelectable="true"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- BOTTOM NAVIGATION -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="85dp"
+        android:baselineAligned="false" android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:elevation="8dp"
+        android:gravity="center">
+
+        <LinearLayout
+            android:id="@+id/navLatest"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:text="@string/Clock"
+                android:textSize="27sp"
+                android:textColor="#929BA8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="@string/Latest"
+                android:textSize="13sp"
+                android:textColor="#929BA8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navSearch"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:text="@string/Searching"
+                android:textSize="30sp"
+                android:textColor="#6556DF"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="@string/search"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#6556DF"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navSaved"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:text="@string/Club"
+                android:textSize="27sp"
+                android:textColor="#929BA8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="@string/saved"
+                android:textSize="13sp"
+                android:textColor="#929BA8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navAlerts"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:text="@string/Clubs"
+                android:textSize="27sp"
+                android:textColor="#929BA8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="@string/Alert"
+                android:textSize="13sp"
+                android:textColor="#929BA8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

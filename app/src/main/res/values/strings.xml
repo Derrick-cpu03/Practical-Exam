@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">PracticalExam_Ong</string>
+    <string name="arxiv_explorer">📚 arXiv Explorer</string>
+    <string name="Search_Papers">Search Papers</string>
+    <string name="Search_Papers_Authors_Topics">Search papers, authors, topics...</string>
+    <string name="Search">🔍</string>
+    <string name="Search_arxiv_papers">🔍 Search arXiv Papers</string>
+    <string name="enter_keywords_author_names_or_topics_to_search_through_millions_of_academic_papers_from_arxiv_org">Enter keywords, author names, or topics to search through millions of academic papers from arXiv.org</string>
+    <string name="Search_tips">Search Tips:</string>
+    <string name="try_machine_learning_or_neural_networks_n_n_search_by_author_geoffrey_hinton_n_n_use_specific_terms_for_better_results">• Try machine learning or neural networks\n\n• Search by author: Geoffrey Hinton\n\n• Use specific terms for better results</string>
+    <string name="Clock">◷</string>
+    <string name="Latest">Latest</string>
+    <string name="Searching">⌕</string>
+    <string name="search">Search</string>
+    <string name="Club">♧</string>
+    <string name="saved">Saved</string>
+    <string name="Clubs">♧</string>
+    <string name="Alert">Alerts</string>
+    <string name="searching_academic_references">Searching academic references...</string>
+    <string name="please_enter_research_topic">Please enter a research topic.</string>
+    <string name="unable_to_retrieve_references">Unable to retrieve references. Please try again.</string>
+    <string name="no_academic_references_found">No academic references found.</string>
+    <string name="error_prefix">Error: </string>
+    <string name="check_internet_connection">\nPlease check your internet connection.</string>
+    <string name="untitled_research">Untitled research</string>
+    <string name="unknown_year">Unknown</string>
+    <string name="not_available">Not available</string>
+    <string name="unknown_author">Unknown author</string>
+    <string name="latest_tab_selected">Latest papers tab selected</string>
+    <string name="search_tab_selected">Search tab selected</string>
+    <string name="saved_tab_selected">Saved papers tab selected</string>
+    <string name="alerts_tab_selected">Alerts tab selected</string>
+</resources>
